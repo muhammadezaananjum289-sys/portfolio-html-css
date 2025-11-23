@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfiolo | HTML & CSS</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+ <header class="navbar">
+      <div class="header-container">
+        <div class="logo">
+          <a href="./index.html"> <h2 style="color: var(--accent);">Muhammad Ezaan Anjum.</h2></a>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" aria-label="Toggle Navigation Menu" />
+        <label for="menu-toggle" class="hamburger" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="main-nav">
+          <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./About.html">About Us</a></li>
+            <li><a href="./pub.html">Skills</a></li>
+            <li><a href="./branches.html" class="active">Projects</a></li>
+
+          
+      
+    </header>
+      <section class="hero">
+        <div class="hero-content-area">
+          <div class="hero-text">
+            <h1 class="hero-content-1">Welcome to My Portfolio</h1>
+            <h2 class="hero-content-2">I'm Muhammad Ezaan Anjum</h2>
+            <h3 class="hero-content-3">
+              Aspiring Full-Stack Developer | Software Engineering Student | Web & Mobile Enthusiast
+            </h3>
+            <p class="hero-content-4">
+              I help brands and individuals stand out online by crafting visually stunning, fast,
+              and user-friendly websites. My goal is to turn your ideas into interactive, responsive
+              designs that leave a lasting impression. ✨
+            </p>
+            <div class="hero-content-btn">
+              <a href="#projects" id="btn-1">View Projects</a>
+              <a href="#contact" id="btn-2">Contact Me</a>
+            </div>
+          </div>
+          <div class="hero-content-pic">
+            <img src="./Images/WhatsApp Image 2025-11-20 at 22.00.15_8f2ec3c3.jpg" alt="Hero Image" />
+          </div>
+        </div>
+      </section>
+<section class="section-about" id="section-about">
+      <h2 class="section-title" id="section-title">About Me</h2>
+      <div class="about-container" id="about-container">
+        <div class="about-journey" id="about-journey">
+          <h3>My Journey</h3>
+          <p>
+            I'm a passionate front-end developer with over 5 years of experience creating
+            responsive, user-friendly websites. My journey began when I built my first website in
+            college, and I've been hooked ever since. I specialize in HTML5, CSS3, JavaScript, and
+            modern frameworks like React. I'm committed to writing clean, efficient code and
+            creating intuitive user interfaces that solve real problems. When I'm not coding, you
+            can find me hiking, reading about new technologies, or experimenting with new design
+            tools and techniques.
+          </p>
+        </div>
+
+        <div class="about-skills" id="about-skills">
+          <h3>My Skills</h3>
+          <div class="skills-list" id="skills-list">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>Responsive Design</span>
+            <span>UI/UX Design</span>
+            <span>Bootstrap</span>
+            <span>Figma</span>
+            <span>Git</span>
+            <span>SASS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="education">
+  <h2 class="section-title">My Education</h2>
+
+  <div class="education-container">
+
+    <div class="education-card">
+      <div class="edu-icon"><i class="fas fa-school"></i></div>
+      <div class="edu-info">
+        <h3>Matriculation</h3>
+        <p> General Science | Islamia English Model School</p>
+        <span class="edu-year">2024 – 2026</span>
+      </div>
+    </div>
+
+    <div class="education-card">
+      <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+      <div class="edu-info">
+        <h3>Mordern Web Application Development</h3>
+        <p>Mern Stack Developer | Saylani (SMIT) Paposh Branch</p>
+        <span class="edu-year">2025 – 2026</span>
+      </div>
+    </div>
+
+    <div class="education-card">
+      <div class="edu-icon"><i class="fas fa-laptop-code"></i></div>
+      <div class="edu-info">
+        <h3>Web Development</h3>
+        <p>Self Learning & Online Courses</p>
+        <span class="edu-year">2023 – Present</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="section" id="experience">
+  <h2 class="section-title">Experience</h2>
+
+  <div class="experience-container">
+
+    <div class="experience-card">
+      <h3>Front-End Developer</h3>
+      <span class="exp-year">2023 – Present</span>
+      <p>
+        Building modern websites using HTML, CSS, JavaScript, and responsive UI.
+        Focused on clean design and smooth user experience.
+      </p>
+    </div>
+
+    <div class="experience-card">
+      <h3>UI/UX Designer</h3>
+      <span class="exp-year">2022 – 2023</span>
+      <p>
+        Designed user-friendly interfaces, wireframes, and prototypes that improved
+        user experience and engagement.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+ <!-- Projects Section -->
+    <section class="section" id="section">
+      <div class="container" id="container">
+        <h2 class="section-title" id="section-title">My Projects</h2>
+        <div class="projects-grid" id="projects-grid">
+          <div class="project-card" id="project-card">
+            <div class="project-image" id="project-image">
+              <img src="./Images/images.png" alt="E-commerce Website" />
+            </div>
+            <div class="project-info" id="project-info">
+              <h3 class="project-title" id="project-title"> Salt & Pepper Clone </h3>
+              <p>
+                A fully responsive e-commerce platform with product filtering, cart functionality,
+                and secure checkout.
+              </p>
+              <div class="project-tags" id="project-tags">
+                <span class="project-tag-1" id="project-tag-1">HTML5</span>
+                <span class="project-tag-2" id="project-tag-2">CSS3</span>
+                <span class="project-tag-3" id="project-tag-3">UI&UX Design</span>
+              </div>
+              <div class="project-btn" id="project-btn">
+                                <span class="project-btn-1" id="project-btn-1">View Project</span>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" id="project-card">
+            <div class="project-image" id="project-image">
+              <img
+                src="./Images/photo-1460925895917-afdab827c52f.avif"
+                alt="Travel App"
+              />
+            </div>
+            <div class="project-info" id="project-info">
+              <h3 class="project-title" id="project-title">Travel Planning App</h3>
+              <p>
+                An interactive travel application that helps users plan trips, book accommodations,
+                and explore destinations.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag-1">JavaScript</span>
+                <span class="project-tag-2">API Integration</span>
+                <span class="project-tag-3">CSS3</span>
+              </div>
+              <div class="project-btn">
+                                <span class="project-btn-2">View Project</span>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="./Images/photo-1551650975-87deedd944c3.avif"
+                alt="Analytics Dashboard"
+              />
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Analytics Dashboard</h3>
+              <p>
+                A data visualization dashboard that displays key metrics and insights with
+                interactive charts and graphs.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag-1">React</span>
+                <span class="project-tag-2">D3.js</span>
+                <span class="project-tag-3">Redux</span>
+              </div>
+              <div class="project-btn">
+                <!-- <a href="#" class="project-btn-3">View Project</a> -->
+                <span class="project-btn-3">View Project</span>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+      <section class="section" id="section">
+      <div class="section-myservices-title">
+        <h3>My Services</h3>
+      </div>
+      <div class="section-myservices">
+        <div class="section-myservices-content-1">
+          <div class="section-myservices-content-iframe-1">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <div class="section-myservices-content-title">
+            <h3>Web Development</h3>
+          </div>
+          <div class="section-myservices-content-area">
+            <p>
+              Custom website development with clean code, responsive design, and cross-browserCustom
+              website development with clean code, responsive design, and cross-browser
+              compatibility. compatibility.
+            </p>
+          </div>
+        </div>
+        <div class="section-myservices-content-2">
+          <div class="section-myservices-content-iframe-1">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <div class="section-myservices-content-title">
+            <h3>UI&UX Design</h3>
+          </div>
+          <div class="section-myservices-content-area">
+            <p>
+              Custom website development with clean code, responsive design, and cross-browserCustom
+              website development with clean code, responsive design, and cross-browser
+              compatibility. compatibility.
+            </p>
+          </div>
+        </div>
+        <div class="section-myservices-content-3">
+          <div class="section-myservices-content-iframe-1">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <div class="section-myservices-content-title">
+            <h3>Responsive Design</h3>
+          </div>
+          <div class="section-myservices-content-area">
+            <p>
+              Custom website development with clean code, responsive design, and cross-browserCustom
+              website development with clean code, responsive design, and cross-browser
+              compatibility. compatibility.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+        <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <h3>Location</h3>
+                <p>Karachi,Pakistan</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>
+                <h3>Email</h3>
+                <p>muhammadezaananjum3@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div>
+                <h3>Phone</h3>
+                <p>03163784559</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="name" class="form-label">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                class="form-input"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Your Email</label>
+              <input
+                type="email"
+                id="email"
+                class="form-input"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                class="form-input"
+                placeholder="Enter subject"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Your Message</label>
+              <textarea
+                id="message"
+                class="form-textarea"
+                placeholder="Enter your message"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+      <section>
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <!-- Left Column -->
+        <div class="footer-col">
+          <div class="footer-logo">Port<span class="fiolo">folio</span></div>
+          <p class="footer-info">
+            Creating beautiful, functional websites that deliver exceptional
+            user experiences.
+          </p>
+          <div class="iframe-links">
+            <a href="#" class="iframe-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="iframe-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="iframe-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="iframe-link"><i class="fab fa-dribbble"></i></a>
+          </div>
+        </div>
+
+        <!-- Middle Column -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Right Column -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Services</h3>
+          <ul class="footer-links">
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">UI/UX Design</a></li>
+            <li><a href="#">Responsive Design</a></li>
+            <li><a href="#">Content Strategy</a></li>
+            <li><a href="#">Digital Marketing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>&copy; 2025 Made By <span>Muhammad Ezaan Anjum</span> | All rights reserved</p>
+      </div>
+    </div>
+  </footer>
+</section>
+
+    </div>
+</body>
+</html>
